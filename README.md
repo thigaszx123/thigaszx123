@@ -1,9 +1,11 @@
+<img align="right" width="64" src="./assets/brasil.svg" alt="Bandeira do Brasil tremulando">
+
 <h1 align="center">Olá, sou o Thiago 👋</h1>
 
 <p align="center">
   <strong>Criador do <a href="#capri-cloud">Capri Cloud</a></strong><br>
   <strong>Estudante de Cibersegurança · Redes e Infraestrutura · Blue Team</strong><br>
-  Ensino médio · Penha, Santa Catarina 🇧🇷
+  Ensino médio · Penha, Santa Catarina, Brasil
 </p>
 
 <p align="center">
