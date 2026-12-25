@@ -4,8 +4,7 @@
 
 <p align="center">
   <strong>Criador do <a href="#capri-cloud">Capri Cloud</a></strong><br>
-  <strong>Estudante de Cibersegurança · Redes e Infraestrutura · Blue Team</strong><br>
-  Ensino médio · Penha, Santa Catarina, Brasil
+  <strong>Estudante de Cibersegurança · Redes e Infraestrutura · Blue Team </strong><br>
 </p>
 
 <p align="center">
