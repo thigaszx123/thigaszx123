@@ -1,55 +1,60 @@
-# Thiago Hunger Pereira
+<h1 align="center">Olá, sou o Thiago 👋</h1>
 
-**Estudante de Cibersegurança | Redes e Infraestrutura | Blue Team / SOC**
+<p align="center">
+  <strong>Criador do <a href="#capri-cloud">Capri Cloud</a></strong><br>
+  <strong>Estudante de Cibersegurança · Redes e Infraestrutura · Blue Team</strong><br>
+  Ensino médio · Penha, Santa Catarina 🇧🇷
+</p>
 
-Sou estudante do ensino médio e estudo cibersegurança, redes e infraestrutura por meio de laboratórios práticos e plataformas de aprendizado. Busco minha primeira oportunidade na área de tecnologia, incluindo suporte técnico, telecomunicações e operações de segurança (SOC).
+<p align="center">
+  <a href="https://tryhackme.com/p/thiagohungerpereira"><img alt="Foco em Blue Team" src="https://img.shields.io/badge/Foco-Blue%20Team-D97757?style=flat-square"></a>
+  <a href="#capri-cloud"><img alt="Laboratório Capri Cloud" src="https://img.shields.io/badge/Home%20Lab-Capri%20Cloud-7C3AED?style=flat-square"></a>
+  <a href="https://www.linkedin.com/in/thiago-pereira-a57147454/"><img alt="Busco minha primeira vaga em TI" src="https://img.shields.io/badge/Busco-Primeira%20vaga%20em%20TI-16A34A?style=flat-square"></a>
+  <a href="https://github.com/thigaszx123"><img alt="Visitas ao perfil" src="https://komarev.com/ghpvc/?username=thigaszx123&amp;label=Visitas%20ao%20perfil&amp;color=2563eb&amp;style=flat-square"></a>
+</p>
 
-## Projetos práticos
+---
 
-### Capri Cloud — Home Lab (em desenvolvimento)
+### Capri Cloud
 
-Laboratório pessoal para aprender administração de sistemas, redes e segurança em equipamentos físicos.
+<p>
+  <a href="#capri-cloud"><img alt="Capri Cloud" src="https://img.shields.io/badge/Capri%20Cloud-071A42?style=flat-square"></a> &nbsp; Estou montando o <a href="#capri-cloud"><strong>Capri Cloud</strong></a>, meu laboratório de redes e segurança em casa.
+</p>
 
-- Configuração e administração de roteador **TP-Link com OpenWrt**, incluindo acesso via SSH e regras de firewall.
-- Montagem e testes de cabeamento Ethernet e conexões de rede.
-- Diagnóstico de conectividade e descoberta de dispositivos com **Nmap**, **ping** e outras ferramentas.
-- Análise de tráfego e protocolos com **Wireshark**.
-- Montagem e diagnóstico de hardware para servidores físicos — etapa ainda em andamento.
-- Planejamento de monitoramento e centralização de logs; ferramentas de SIEM ainda não implantadas.
+### 🧭 O que faço na prática
 
-> O Capri Cloud é um projeto de aprendizado, não uma empresa de hospedagem em operação.
+- 🌐 **Redes** — Monto cabos Ethernet, configuro roteadores e investigo falhas de conexão.
+- 🐧 **Linux** — Administro meu roteador via SSH e pratico no Ubuntu Server.
+- 🔎 **Análise de tráfego** — Uso o Wireshark para entender como os dispositivos se encontram na rede.
+- 🛡️ **Blue Team** — Reviso regras de firewall e estudo como investigar acessos pelos logs.
+- 🖥️ **Hardware** — Monto computadores e verifico a compatibilidade de peças.
 
-## Formação complementar
+### 🛠️ Tecnologias
 
-- **TryHackMe — Pre Security:** trilha de aprendizado concluída em 2026.
-- **TryHackMe — laboratórios de Linux, Windows, redes e segurança:** estudos contínuos.
-- **Cisco Networking Academy:** estudos iniciados, sem curso concluído informado.
+<a href="https://www.kernel.org/"><img alt="Linux" src="https://img.shields.io/badge/Linux-171717?style=for-the-badge&amp;logo=linux&amp;logoColor=white"></a> <a href="https://www.microsoft.com/pt-br/windows"><img alt="Windows" src="https://img.shields.io/badge/Windows-50565E?style=for-the-badge"></a>
 
-[Perfil TryHackMe](https://tryhackme.com/p/thiagohungerpereira) · [Credly](https://www.credly.com/users/thiago-pereira.acf0a7ea)
+<a href="https://ubuntu.com/server"><img alt="Ubuntu" src="https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&amp;logo=ubuntu&amp;logoColor=white"></a>
+<a href="https://openwrt.org"><img alt="OpenWrt" src="https://img.shields.io/badge/OpenWrt-00A3E0?style=flat-square&amp;logo=openwrt&amp;logoColor=white"></a>
+<a href="https://www.wireshark.org"><img alt="Wireshark" src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&amp;logo=wireshark&amp;logoColor=white"></a>
+<a href="https://nmap.org"><img alt="Nmap" src="https://img.shields.io/badge/Nmap-334155?style=flat-square"></a>
+<a href="https://www.gnu.org/software/bash/"><img alt="Bash" src="https://img.shields.io/badge/Bash-36834B?style=flat-square&amp;logo=gnubash&amp;logoColor=white"></a>
+<a href="https://www.virtualbox.org"><img alt="VirtualBox" src="https://img.shields.io/badge/VirtualBox-183A61?style=flat-square&amp;logo=virtualbox&amp;logoColor=white"></a>
+<a href="https://tryhackme.com/p/thiagohungerpereira"><img alt="TryHackMe" src="https://img.shields.io/badge/TryHackMe-A52B36?style=flat-square&amp;logo=tryhackme&amp;logoColor=white"></a>
 
-## Conhecimentos e ferramentas
+### 🎓 Cursos e trilhas
 
-| Área | Estudos e prática |
-| --- | --- |
-| Redes | TCP/IP, DNS, DHCP, endereçamento IP e conectividade — fundamentos em desenvolvimento |
-| Sistemas | Windows, Linux, terminal e SSH |
-| Roteadores | OpenWrt, configuração LAN/WAN e firewall |
-| Análise de rede | Nmap, Wireshark, ping e traceroute |
-| Segurança | Fundamentos de Blue Team, monitoramento, logs e conceitos de SIEM |
-| Infraestrutura | Cabeamento RJ45, montagem e diagnóstico de hardware |
+🏅 [**Pre Security**](https://tryhackme.com/p/thiagohungerpereira) · Concluída em 2026  
+📚 [**Cyber Security 101**](https://tryhackme.com/p/thiagohungerpereira) · Em andamento  
+🌐 [**Cisco Networking Academy**](https://www.netacad.com/) · Estudando fundamentos de redes
 
-## Objetivos atuais
+### 🚀 Projetos
 
-- [x] Concluir a trilha Pre Security no TryHackMe
-- [x] Configurar o OpenWrt e realizar cabeamento de rede no laboratório
-- [ ] Recuperar e colocar os servidores físicos do Capri Cloud em funcionamento
-- [ ] Documentar diagnósticos de rede e atividades defensivas no GitHub
-- [ ] Aprofundar Linux, TCP/IP, DNS, DHCP e VLANs
-- [ ] Aprender Python para automação em segurança
-- [ ] Buscar oportunidade inicial em suporte, telecomunicações ou SOC
+- 📡 **Rede doméstica com OpenWrt** — Instalei o sistema em um TP-Link e revisei as regras de entrada da interface WAN.
+- 🐧 **Ubuntu Server no VirtualBox** — Configurei redes NAT e Host-Only e usei o UFW para bloquear conexões de entrada por padrão.
+- 🔐 **Próximo laboratório** — Comparar nos logs do SSH uma tentativa de login bem-sucedida com uma falha de autenticação.
 
-## Contato
+### 🤝 Contato
 
-[GitHub](https://github.com/thigaszx123) · [TryHackMe](https://tryhackme.com/p/thiagohungerpereira) · [Credly](https://www.credly.com/users/thiago-pereira.acf0a7ea)
+Busco minha primeira oportunidade em **suporte de TI, redes ou operações de segurança (SOC N1)**.
 
-*Última atualização: dezembro de 2026.*
+<a href="https://www.linkedin.com/in/thiago-pereira-a57147454/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square"></a> <a href="https://tryhackme.com/p/thiagohungerpereira"><img alt="TryHackMe" src="https://img.shields.io/badge/TryHackMe-212C42?style=flat-square&amp;logo=tryhackme&amp;logoColor=white"></a> <a href="https://www.credly.com/users/thiago-pereira.acf0a7ea"><img alt="Credly" src="https://img.shields.io/badge/Credly-E56A12?style=flat-square&amp;logo=credly&amp;logoColor=white"></a>
