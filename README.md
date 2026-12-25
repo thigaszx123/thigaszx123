@@ -55,7 +55,6 @@
 - 🔐 **Próximo laboratório** — Comparar nos logs do SSH uma tentativa de login bem-sucedida com uma falha de autenticação.
 
 ### 🤝 Contato
-
-Busco minha primeira oportunidade em **suporte de TI, redes ou operações de segurança (SOC N1)**.
+Busco oportunidades na área de TI
 
 <a href="https://www.linkedin.com/in/thiago-pereira-a57147454/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square"></a> <a href="https://tryhackme.com/p/thiagohungerpereira"><img alt="TryHackMe" src="https://img.shields.io/badge/TryHackMe-212C42?style=flat-square&amp;logo=tryhackme&amp;logoColor=white"></a> <a href="https://www.credly.com/users/thiago-pereira.acf0a7ea"><img alt="Credly" src="https://img.shields.io/badge/Credly-E56A12?style=flat-square&amp;logo=credly&amp;logoColor=white"></a>
